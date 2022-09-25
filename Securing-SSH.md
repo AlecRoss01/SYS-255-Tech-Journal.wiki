@@ -1,0 +1,3 @@
+* Within the sshd (ssh daemon) configuration files, there is a single option called allow root ssh, saying no to it prevents direct ssh login to root
+* the ssh configuration files are in the /etc/ssh directory, and sshd is the specific config desired, since it is the daemon config
+* since sshd is a daemon it can be restarted with systemctl restart sshd, so once edits are made to the sshd_conf file, you can use systemctl restart to set them in place

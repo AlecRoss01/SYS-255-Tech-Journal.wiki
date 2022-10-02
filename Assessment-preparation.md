@@ -1,0 +1,2 @@
+https://drive.google.com/file/d/1KZrvEPbrgeYxO55nCLYjQsF_2u_qKG5J/view?usp=sharing
+By going over the labs, I can memorize the steps and functions of all of the different devices that are setup. alongside that, I still have snapshots from the beginning of the semester, so I can try and rebuild my entire domain from scratch. by doing so I can help muscle memory all of the functions and such to make my domain again.

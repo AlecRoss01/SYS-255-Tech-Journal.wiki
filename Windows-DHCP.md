@@ -1,0 +1,1 @@
+* explanation of setting up windows dhcp with windows server manager https://www.techtarget.com/searchnetworking/tip/A-guide-to-Windows-DHCP-server-configuration#:~:text=To%20add%20DHCP%20using%20Server,DHCP%20in%20the%20Roles%20list.&text=Install%20the%20DHCP%20role%20by,it%20by%20selecting%20Tools%20%3E%20DHCP.
